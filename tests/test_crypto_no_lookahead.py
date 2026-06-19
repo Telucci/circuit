@@ -41,10 +41,12 @@ class CryptoNoLookaheadTests(unittest.TestCase):
         ]
         fake_exchange = mock.Mock()
         fake_exchange.fetch_ohlcv.return_value = raw
-        with mock.patch.object(crypto_market, "_get_exchange", return_value=fake_exchange):
-            with mock.patch.object(crypto_market, "_drop_incomplete_candle", side_effect=lambda df, tf: df):
-                with mock.patch.object(crypto_market, "_assert_ohlcv_not_stale"):
-                    df = crypto_market.get_crypto_ohlcv(
-                        "BTC-USD", timeframe="1d", lookback=30, curr_date="2026-04-02"
-                    )
+        with (
+            mock.patch.object(crypto_market, "_get_exchange", return_value=fake_exchange),
+            mock.patch.object(crypto_market, "_drop_incomplete_candle", side_effect=lambda df, tf: df),
+            mock.patch.object(crypto_market, "_assert_ohlcv_not_stale"),
+        ):
+            df = crypto_market.get_crypto_ohlcv(
+                "BTC-USD", timeframe="1d", lookback=30, curr_date="2026-04-02"
+            )
         self.assertTrue((df["Date"] <= pd.to_datetime("2026-04-02")).all())

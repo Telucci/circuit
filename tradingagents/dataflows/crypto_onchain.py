@@ -59,7 +59,7 @@ def get_token_onchain(symbol_or_address: Annotated[str, "symbol or contract addr
         prices = _request(f"prices/current/{coin_id}", base_url=COINS_BASE)
         coin_data = prices.get("coins", {}).get(coin_id, {})
         price = coin_data.get("price")
-        mcap = coin_data.get("confidence")  # llama uses confidence field loosely
+        coin_data.get("confidence")  # llama uses confidence field loosely
 
         lines = [
             f"## On-chain context — {canonical}",

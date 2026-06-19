@@ -15,7 +15,6 @@ from tradingagents.agents.utils.agent_utils import (
     build_instrument_context,
     get_balance_sheet,
     get_cashflow,
-    get_crypto_social_data,
     get_fundamentals,
     get_funding_rate,
     get_global_news,

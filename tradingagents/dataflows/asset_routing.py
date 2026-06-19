@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import copy
 
-
 CRYPTO_DATA_VENDORS = {
     "core_stock_apis": "ccxt",
     "technical_indicators": "ccxt",
