@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/Telucci.png" style="width: 60%; height: auto;">
+  <img src="assets/brand.png" style="width: 60%; height: auto;">
 </p>
 
 <div align="center" style="line-height: 1;">
   <a href="https://arxiv.org/abs/2412.20138" target="_blank"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv"/></a>
-  <a href="https://discord.com/invite/hk9PGKShPK" target="_blank"><img alt="Discord" src="https://img.shields.io/badge/Discord-TradingResearch-7289da?logo=discord&logoColor=white&color=7289da"/></a>
+  <a href="https://github.com/Telucci/circuit" target="_blank"><img alt="Discord" src="https://img.shields.io/badge/Community-Circuit-7289da?logo=discord&logoColor=white&color=7289da"/></a>
   <a href="./assets/wechat.png" target="_blank"><img alt="WeChat" src="https://img.shields.io/badge/Circuit-brightgreen?logo=wechat&logoColor=white"/></a>
   <a href="https://github.com/Telucci" target="_blank"><img alt="X Follow" src="https://img.shields.io/badge/X-Telucci-white?logo=x&logoColor=white"/></a>
   <br>
@@ -63,7 +63,7 @@ TradingAgents is a multi-agent trading framework that mirrors the dynamics of re
   <img src="assets/schema.png" style="width: 100%; height: auto;">
 </p>
 
-> TradingAgents framework is designed for research purposes. Trading performance may vary based on many factors, including the chosen backbone language models, model temperature, trading periods, the quality of data, and other non-deterministic factors. [It is not intended as financial, investment, or trading advice.](https://tauric.ai/disclaimer/)
+> TradingAgents framework is designed for research purposes. Trading performance may vary based on many factors, including the chosen backbone language models, model temperature, trading periods, the quality of data, and other non-deterministic factors. It is not intended as financial, investment, or trading advice.
 
 Our framework decomposes complex trading tasks into specialized roles.
 
